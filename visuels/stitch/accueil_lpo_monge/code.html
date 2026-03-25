@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lycée Polyvalent Monge | L'Excellence Académique</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "on-tertiary-fixed-variant": "#005313",
+                "primary-fixed-dim": "#abc7ff",
+                "surface-bright": "#f8f9fb",
+                "background": "#f8f9fb",
+                "on-secondary": "#ffffff",
+                "surface-container-high": "#e6e8ea",
+                "surface-container-lowest": "#ffffff",
+                "secondary-container": "#fdc003",
+                "on-background": "#191c1e",
+                "on-primary-fixed": "#001b3f",
+                "on-secondary-fixed": "#261a00",
+                "primary-fixed": "#d7e2ff",
+                "tertiary-container": "#005915",
+                "surface-tint": "#255dad",
+                "secondary-fixed": "#ffdf9e",
+                "outline-variant": "#c2c6d3",
+                "on-secondary-container": "#6c5000",
+                "outline": "#737783",
+                "tertiary-fixed": "#98f994",
+                "on-primary": "#ffffff",
+                "on-primary-fixed-variant": "#00458f",
+                "primary-container": "#004a99",
+                "on-secondary-fixed-variant": "#5b4300",
+                "on-tertiary-container": "#73d171",
+                "secondary-fixed-dim": "#fabd00",
+                "surface-dim": "#d8dadc",
+                "on-tertiary": "#ffffff",
+                "surface-container-highest": "#e0e3e5",
+                "tertiary": "#003f0c",
+                "error-container": "#ffdad6",
+                "tertiary-fixed-dim": "#7ddc7a",
+                "surface-container": "#eceef0",
+                "on-error-container": "#93000a",
+                "inverse-primary": "#abc7ff",
+                "surface": "#f8f9fb",
+                "on-surface": "#191c1e",
+                "secondary": "#785900",
+                "surface-variant": "#e0e3e5",
+                "on-primary-container": "#9bbdff",
+                "on-surface-variant": "#424751",
+                "inverse-surface": "#2d3133",
+                "surface-container-low": "#f2f4f6",
+                "on-error": "#ffffff",
+                "error": "#ba1a1a",
+                "inverse-on-surface": "#eff1f3",
+                "on-tertiary-fixed": "#002204",
+                "primary": "#00346f"
+              },
+              fontFamily: {
+                "headline": ["Work Sans"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Top Navigation Shell -->
+<header class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md sticky top-0 z-50 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black text-blue-900 dark:text-white tracking-tighter uppercase font-headline"><img alt="LPO Monge Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujrFPg-dkDxPzycdcZWsKFLUCWj4n16EYGvGNYHnrdlaoONb02-LqDpblGmfdwAXyDN1wECuSdqwZqOgqyFlgS94vMCpaVIaYS1O1Ou3a9hckSp3PEF06Kiv-iJYkyamGWVR7gfwqLIIPKaIEmM_r5HYPA8ZD8HgYiRgUudPBOddImRi-IbpluXg2Descj5oB4NYrjQ-uQE2B6UHNowk3fRRE6KNsY7yXUtnjc2_9PCws2G3y0F_5IXl_mSi_DBfiXkG_sB0GHgcTo"/></div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-blue-700 dark:text-blue-400 border-b-2 border-blue-700 dark:border-blue-400 pb-1 font-headline font-bold tracking-tight" href="#">Accueil</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors font-headline font-bold tracking-tight" href="#">ENT</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors font-headline font-bold tracking-tight" href="#">Pronote</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors font-headline font-bold tracking-tight" href="#">Cantine</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors font-headline font-bold tracking-tight" href="#">Inscriptions</a>
+</nav>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-full font-bold hover:opacity-90 transition-all scale-95 duration-200 ease-in-out">
+                Contact
+            </button>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 sm:px-8">
+<!-- Hero Section -->
+<section class="py-12 md:py-20 flex flex-col md:flex-row items-center gap-12">
+<div class="w-full md:w-3/5">
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold text-primary leading-[1.1] mb-6 tracking-tight">
+                    Lycée polyvalent <span class="block text-secondary">&amp; métiers du futur.</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-medium max-w-2xl mb-8 leading-relaxed">
+                    Lycée des métiers de l’automobile et de la logistique — Former les experts de la mobilité de demain.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-white px-8 py-4 rounded-full font-bold text-lg flex items-center gap-2 hover:translate-y-[-2px] transition-transform">
+                        Découvrir les formations <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="bg-surface-container-low text-primary px-8 py-4 rounded-full font-bold text-lg hover:bg-surface-container-high transition-colors border border-outline-variant/10">
+                        Prochaines JPO
+                    </button>
+</div>
+</div>
+<div class="w-full md:w-2/5 relative">
+<div class="aspect-square rounded-[3rem] overflow-hidden shadow-2xl rotate-3">
+<img alt="Atelier Automobile" class="w-full h-full object-cover" data-alt="Modern automotive workshop with high-end diagnostic tools and clean white surfaces, professional cinematic lighting, bright and focused atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrJLgr_yPJLaVFg8gP75h3CiStSQJCayEclyt8rZ_ET3bVSLhG2HMToyTa2Lql7PQtkSYOJEfnMzlYlbyka2kH7SOeBn7UcH_rH3A4AbDr0WxsW27KNq6H1Gf6nhic0BU6tifZqwKaKTvLUIF4Fmj0XusRIK2qXb58PhmLRaW2o4f4bCIrhnp6jiHPKerp8poy05Nhs789VeK9BAxjKRmrj2AaDz7CE1ofZ8a8t7soWsDzbevSNiEVpI4F9guc0-P8gXIuHCjGTkun"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-tertiary text-white p-6 rounded-2xl shadow-xl max-w-[240px]">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-tertiary-fixed">eco</span>
+<span class="font-bold uppercase tracking-wider text-xs">Engagement Vert</span>
+</div>
+<p class="text-sm font-medium leading-snug">Pôle Excellence Environnement &amp; Technologies Durables.</p>
+</div>
+</div>
+</section>
+<!-- Quick Access Bento Grid -->
+<section class="py-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- ENT/Pronote Access -->
+<div class="md:col-span-2 bg-surface-container-low p-8 rounded-3xl flex flex-col justify-between group cursor-pointer hover:bg-surface-container-high transition-all">
+<div>
+<div class="flex gap-3 mb-6">
+<div class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined">login</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+</div>
+<h3 class="text-3xl font-headline font-bold text-primary mb-2">Espaces Numériques</h3>
+<p class="text-on-surface-variant">Accédez à l'ENT, Pronote et au service de restauration scolaire en un clic.</p>
+</div>
+<div class="mt-8 flex gap-2">
+<span class="px-4 py-1.5 bg-white rounded-md text-xs font-bold text-primary uppercase tracking-widest">ENT</span>
+<span class="px-4 py-1.5 bg-white rounded-md text-xs font-bold text-primary uppercase tracking-widest">Pronote</span>
+</div>
+</div>
+<!-- JPO Card -->
+<div class="bg-secondary-container p-8 rounded-3xl flex flex-col justify-between relative overflow-hidden group">
+<div class="relative z-10">
+<span class="bg-on-secondary-container text-white text-[10px] font-black px-2 py-1 rounded-full uppercase mb-4 inline-block">Événement</span>
+<h3 class="text-2xl font-headline font-black text-on-secondary-container leading-tight">Portes Ouvertes 2024</h3>
+</div>
+<div class="mt-4 relative z-10">
+<p class="text-on-secondary-container/80 font-bold text-sm">Samedi 16 Mars</p>
+<p class="text-on-secondary-container/80 text-sm">9h00 - 13h00</p>
+</div>
+<span class="material-symbols-outlined absolute -bottom-4 -right-4 text-9xl text-on-secondary-container/10 rotate-12 group-hover:rotate-0 transition-transform">school</span>
+</div>
+<!-- Formations Card -->
+<div class="bg-primary text-white p-8 rounded-3xl flex flex-col justify-between group cursor-pointer">
+<span class="material-symbols-outlined text-4xl mb-4">account_tree</span>
+<div>
+<h3 class="text-2xl font-headline font-bold mb-2">Formations</h3>
+<p class="text-primary-fixed-dim text-sm leading-relaxed">Général, Technologique &amp; Professionnel : trouvez votre voie d'excellence.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- News Section -->
+<section class="py-16">
+<div class="flex justify-between items-end mb-10">
+<div class="max-w-xl">
+<h2 class="text-4xl font-headline font-extrabold text-primary mb-4 tracking-tight">Actualités du Lycée</h2>
+<p class="text-on-surface-variant font-medium">Suivez les projets, les réussites de nos élèves et la vie de notre établissement au quotidien.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 group" href="#">
+                    Voir toutes les actus
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+<!-- News Item 1 -->
+<div class="group">
+<div class="aspect-[4/3] rounded-2xl overflow-hidden mb-6 bg-surface-container">
+<img alt="Logistique Monge" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Wide shot of a modern logistics warehouse with yellow forklifts and organized shelving, bright industrial interior, clean and efficient atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeFzfF2kQ2QogDKnUw7zXT8BA9fjqyXovX4NcUN6PUXPnZwPwtzWl6Bf2q9Bb1Y5uMCUBd2_-osx8qPiIeb9NPYH7BrPP7gAz2xZKS6KjverPguaKYMjyBpRHQsii0siyKjTT2HyzjP778E4ar05Xiicm7z8NO0kYGIDudJH9KgL8b6oLWzEmF9Yz6vo3VJ9AU6wn8g1weVRRURpqSnfllIHHweNov_OANfpOO5_m__KjkbJ6jwrBSfv0h65BgSdHVFggxeN4TGbCb"/>
+</div>
+<div class="flex items-center gap-3 mb-3">
+<span class="text-xs font-bold text-secondary uppercase tracking-widest">Logistique</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-xs text-on-surface-variant font-medium">12 Oct. 2023</span>
+</div>
+<h4 class="text-xl font-headline font-bold text-primary mb-3 leading-snug group-hover:text-secondary transition-colors">Nouveau partenariat avec le pôle logistique régional</h4>
+<p class="text-on-surface-variant text-sm line-clamp-2">Une opportunité unique pour nos étudiants de découvrir les dernières technologies de gestion de flux...</p>
+</div>
+<!-- News Item 2 -->
+<div class="group">
+<div class="aspect-[4/3] rounded-2xl overflow-hidden mb-6 bg-surface-container">
+<img alt="Technologie Automobile" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close-up of a student working on an electric car engine, wires and circuits visible, focus on hands and technical components, clean technology aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCE1j2ursaqA6UgOsauO9jugnCBOuh-m1J6OnaBBf6_bWBokeqc8xhiJneHYXt2bL3RPtfCG-VD3lNu3UcH5aNM_7o9uorhPk039-csRBltw7rZDy5XEmWu5g_PEgWZk3w8ak11F__tbAtHOJekrK1u8F3Wz-YKZ64yvFTLwQTKcPhQmp6uceshPa9Ur7wBwJxOSUZkWgUTZuJz_pHogk6csUDKPH3Q5oqu5kQFS2ciSnpADaFB0GI0AHTP8YyB_jYI-XIYt486PHh2"/>
+</div>
+<div class="flex items-center gap-3 mb-3">
+<span class="text-xs font-bold text-tertiary uppercase tracking-widest">Environnement</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-xs text-on-surface-variant font-medium">08 Oct. 2023</span>
+</div>
+<h4 class="text-xl font-headline font-bold text-primary mb-3 leading-snug group-hover:text-secondary transition-colors">Inauguration de l'atelier motorisation électrique</h4>
+<p class="text-on-surface-variant text-sm line-clamp-2">Le lycée franchit une nouvelle étape vers l'agronomie durable et les motorisations décarbonées.</p>
+</div>
+<!-- News Item 3 -->
+<div class="group">
+<div class="aspect-[4/3] rounded-2xl overflow-hidden mb-6 bg-surface-container">
+<img alt="Réussite scolaire" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Group of diverse students in a bright library setting, collaborating with laptops and notebooks, natural soft window light, professional academic mood" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLLCVNdYbUj6ILbk2Y6sEnTiFPwlyhgg7t7SajmE03CDl87IfC8ZNNNwZCXygRNpuB74siMF-gfmRQ7ZVnOcL-QGNHsb_HBeAkThyvT33W84_4CIT-QvM3GLZVgXiHdY4D-CAaOqIDbSa7qyLLeMsrgglXM_lQLjdxCqyqXtUriTf2UUb7x_KENt7dvseSy21cGjUgB4AIAIfdawxMxyC3GprBpkH75BzhXMxPEOrmbYjYHFQWzKieBRRd3BTSBkhmwhs8o_sMZDjg"/>
+</div>
+<div class="flex items-center gap-3 mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-widest">Vie Lycéenne</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-xs text-on-surface-variant font-medium">02 Oct. 2023</span>
+</div>
+<h4 class="text-xl font-headline font-bold text-primary mb-3 leading-snug group-hover:text-secondary transition-colors">Résultats exceptionnels au concours des métiers</h4>
+<p class="text-on-surface-variant text-sm line-clamp-2">Trois de nos élèves ont été récompensés pour leur expertise technique et leur rigueur académique.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-12">
+<div class="bg-primary-container rounded-[2rem] p-12 text-center relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="text-3xl md:text-5xl font-headline font-black text-white mb-6">Rejoignez l'élite de la mobilité</h2>
+<p class="text-on-primary-container text-lg max-w-2xl mx-auto mb-10">Inscriptions ouvertes pour la rentrée prochaine. Construisons ensemble votre parcours professionnel.</p>
+<button class="bg-secondary text-on-secondary px-10 py-4 rounded-full font-bold text-lg hover:shadow-lg transition-all active:scale-95">
+                        Dossier d'inscription
+                    </button>
+</div>
+<!-- Abstract Engine Decoration -->
+<span class="material-symbols-outlined absolute -top-10 -left-10 text-[15rem] text-white/5 rotate-12">settings</span>
+<span class="material-symbols-outlined absolute -bottom-10 -right-10 text-[15rem] text-white/5 -rotate-12">local_shipping</span>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-900 dark:bg-black w-full pt-16 pb-8 px-8 mt-20 border-t border-slate-800">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto">
+<div class="md:col-span-1">
+<div class="mb-6"><img alt="LPO Monge Logo" class="h-10 w-auto object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida/ADBb0ujrFPg-dkDxPzycdcZWsKFLUCWj4n16EYGvGNYHnrdlaoONb02-LqDpblGmfdwAXyDN1wECuSdqwZqOgqyFlgS94vMCpaVIaYS1O1Ou3a9hckSp3PEF06Kiv-iJYkyamGWVR7gfwqLIIPKaIEmM_r5HYPA8ZD8HgYiRgUudPBOddImRi-IbpluXg2Descj5oB4NYrjQ-uQE2B6UHNowk3fRRE6KNsY7yXUtnjc2_9PCws2G3y0F_5IXl_mSi_DBfiXkG_sB0GHgcTo"/></div>
+<p class="text-slate-400 text-sm leading-relaxed mb-6 font-body">L'excellence au service de l'industrie, de l'automobile et de la logistique durable.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-white hover:bg-amber-500 transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">social_leaderboard</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-white hover:bg-amber-500 transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="text-amber-500 dark:text-amber-400 font-bold mb-6 text-sm uppercase tracking-widest">Navigation</h5>
+<ul class="space-y-4">
+<li><a class="text-slate-400 hover:text-amber-400 transition-colors text-sm hover:underline decoration-amber-500 underline-offset-4" href="#">Accueil</a></li>
+<li><a class="text-slate-400 hover:text-amber-400 transition-colors text-sm hover:underline decoration-amber-500 underline-offset-4" href="#">Les Formations</a></li>
+<li><a class="text-slate-400 hover:text-amber-400 transition-colors text-sm hover:underline decoration-amber-500 underline-offset-4" href="#">Vie au Lycée</a></li>
+<li><a class="text-slate-400 hover:text-amber-400 transition-colors text-sm hover:underline decoration-amber-500 underline-offset-4" href="#">Orientation</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-amber-500 dark:text-amber-400 font-bold mb-6 text-sm uppercase tracking-widest">Informations</h5>
+<ul class="space-y-4">
+<li><a class="text-slate-400 hover:text-amber-400 transition-colors text-sm hover:underline decoration-amber-500 underline-offset-4" href="#">Accessibilité</a></li>
+<li><a class="text-slate-400 hover:text-amber-400 transition-colors text-sm hover:underline decoration-amber-500 underline-offset-4" href="#">Données Personnelles</a></li>
+<li><a class="text-slate-400 hover:text-amber-400 transition-colors text-sm hover:underline decoration-amber-500 underline-offset-4" href="#">Plan du Site</a></li>
+<li><a class="text-slate-400 hover:text-amber-400 transition-colors text-sm hover:underline decoration-amber-500 underline-offset-4" href="#">Mentions Légales</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-amber-500 dark:text-amber-400 font-bold mb-6 text-sm uppercase tracking-widest">Contact</h5>
+<p class="text-slate-400 text-sm mb-2">123 Avenue de l'Excellence</p>
+<p class="text-slate-400 text-sm mb-6">75000 Ville — France</p>
+<a class="text-white font-semibold hover:text-amber-400 transition-colors text-sm flex items-center gap-2" href="mailto:contact@lpo-monge.fr">
+<span class="material-symbols-outlined text-sm">mail</span>
+                    contact@lpo-monge.fr
+                </a>
+</div>
+</div>
+<div class="max-w-7xl mx-auto pt-12 mt-12 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-400 text-xs font-body">© 2024 Lycée Polyvalent Monge - Tous droits réservés.</p>
+<div class="flex gap-6">
+<span class="text-slate-500 text-[10px] uppercase font-bold tracking-tighter">Éducation Nationale</span>
+<span class="text-slate-500 text-[10px] uppercase font-bold tracking-tighter">Région Académique</span>
+</div>
+</div>
+</footer>
+</body></html>
